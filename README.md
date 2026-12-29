@@ -71,7 +71,7 @@ Software used: <b>Tableau</b>
   <br>
   
   <img src="https://user-images.githubusercontent.com/113085803/229277078-5e2a9ab0-10af-43f6-a862-7727770659ec.png"/>
-  <b><i>Figure 3<br>EEarthquake based on its magnitude type</i></b>
+  <b><i>Figure 3<br>Earthquake based on its magnitude type</i></b>
   <br>
   <br>
   
@@ -219,7 +219,7 @@ The predicted values from SVM model when evaluated using mse and r2 metrics:
   <li>Mean squared error (MSE): 0.15599</li>
   <li>R-squared (R2) score: 0.14288</li>
 </ul>
-<p>These results indicate that the random forest model was able to accurately predict the magnitude of earthquakes based on the given features. The low MSE and high R2 score indicate that the model was making accurate predictions, and was able to explain a large proportion of the variance in the target variable.</p>
+<p>Random forest had the lowest error of the regression models we tested. Its R2 score of 0.14 means it explains only a small part of the variation in magnitude, so there is clear room to improve, for example with more features or a different model.</p>
 
 <p>Overall, the random forest algorithm is a powerful tool for machine learning tasks, and can be used in a variety of applications, including finance, healthcare, and image recognition</p>
 
